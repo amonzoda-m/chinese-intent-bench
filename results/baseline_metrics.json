@@ -1,0 +1,144 @@
+{
+  "sklearn": "1.7.2",
+  "majority_intent": "calendar_set",
+  "splits": {
+    "dev": {
+      "all": {
+        "majority": {
+          "examples": 2033,
+          "intents_in_gold": 59,
+          "accuracy": 0.06443679291687161,
+          "macro_f1": 0.00205206930041668
+        },
+        "char_1": {
+          "examples": 2033,
+          "intents_in_gold": 59,
+          "accuracy": 0.8298081652729956,
+          "macro_f1": 0.8145359523909291
+        },
+        "char_1_to_3": {
+          "examples": 2033,
+          "intents_in_gold": 59,
+          "accuracy": 0.8298081652729956,
+          "macro_f1": 0.8150824304375383
+        }
+      },
+      "no_exact_train_match": {
+        "majority": {
+          "examples": 1889,
+          "intents_in_gold": 59,
+          "accuracy": 0.06829010058231869,
+          "macro_f1": 0.0021669382338613493
+        },
+        "char_1": {
+          "examples": 1889,
+          "intents_in_gold": 59,
+          "accuracy": 0.8221281101111699,
+          "macro_f1": 0.8022403542971674
+        },
+        "char_1_to_3": {
+          "examples": 1889,
+          "intents_in_gold": 59,
+          "accuracy": 0.822657490735839,
+          "macro_f1": 0.7922788120059254
+        }
+      },
+      "exact_train_matches": 144
+    },
+    "test": {
+      "all": {
+        "majority": {
+          "examples": 2974,
+          "intents_in_gold": 59,
+          "accuracy": 0.07027572293207801,
+          "macro_f1": 0.0022258076540093825
+        },
+        "char_1": {
+          "examples": 2974,
+          "intents_in_gold": 59,
+          "accuracy": 0.8214525891055817,
+          "macro_f1": 0.7844157741615628
+        },
+        "char_1_to_3": {
+          "examples": 2974,
+          "intents_in_gold": 59,
+          "accuracy": 0.8375924680564896,
+          "macro_f1": 0.7929707885395205
+        }
+      },
+      "no_exact_train_match": {
+        "majority": {
+          "examples": 2751,
+          "intents_in_gold": 59,
+          "accuracy": 0.07415485278080698,
+          "macro_f1": 0.0023401875591499612
+        },
+        "char_1": {
+          "examples": 2751,
+          "intents_in_gold": 59,
+          "accuracy": 0.8124318429661941,
+          "macro_f1": 0.7736373549289779
+        },
+        "char_1_to_3": {
+          "examples": 2751,
+          "intents_in_gold": 59,
+          "accuracy": 0.8295165394402035,
+          "macro_f1": 0.7812921407173279
+        }
+      },
+      "exact_train_matches": 223
+    }
+  },
+  "test_confusions_char_1_to_3": [
+    {
+      "gold": "general_quirky",
+      "predicted": "qa_factoid",
+      "count": 16
+    },
+    {
+      "gold": "calendar_query",
+      "predicted": "calendar_set",
+      "count": 15
+    },
+    {
+      "gold": "play_radio",
+      "predicted": "play_music",
+      "count": 14
+    },
+    {
+      "gold": "general_quirky",
+      "predicted": "news_query",
+      "count": 12
+    },
+    {
+      "gold": "calendar_set",
+      "predicted": "calendar_query",
+      "count": 11
+    },
+    {
+      "gold": "qa_factoid",
+      "predicted": "general_quirky",
+      "count": 9
+    },
+    {
+      "gold": "general_quirky",
+      "predicted": "calendar_query",
+      "count": 8
+    },
+    {
+      "gold": "lists_remove",
+      "predicted": "calendar_remove",
+      "count": 8
+    },
+    {
+      "gold": "general_quirky",
+      "predicted": "weather_query",
+      "count": 6
+    },
+    {
+      "gold": "lists_remove",
+      "predicted": "lists_query",
+      "count": 6
+    }
+  ]
+}

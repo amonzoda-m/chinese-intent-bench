@@ -1,0 +1,20 @@
+{
+  "split": "test",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "seed": 42,
+  "max_per_intent": 2,
+  "limit": null,
+  "char_1_to_3": {
+    "examples": 117,
+    "intents_in_gold": 59,
+    "accuracy": 0.7948717948717948,
+    "macro_f1": 0.7740920096852298
+  },
+  "qwen": {
+    "examples": 117,
+    "intents_in_gold": 59,
+    "accuracy": 0.6752136752136753,
+    "macro_f1": 0.642830239440409
+  },
+  "invalid_qwen_outputs": 0
+}
