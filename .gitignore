@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+results/test_predictions.csv
+results/qwen_dev_*
+results/*_preview.*
